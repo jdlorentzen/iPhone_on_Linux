@@ -44,6 +44,7 @@ REPORT_MAP = bytes.fromhex(
     "C0"
     # Absolute pointer: 3 buttons, 16-bit X/Y over the whole screen. It comes before the
     # relative mouse, as in a layout known to work with iOS AssistiveTouch.
+    # Adapted from iPhone Use via Mac_iPhone_touch (MIT), see THIRD_PARTY_NOTICES.md.
     "05 01 09 02 A1 01 85 04 09 01 A1 00"
     "05 09 19 01 29 03 15 00 25 01 95 03 75 01 81 02"
     "95 01 75 05 81 01"
